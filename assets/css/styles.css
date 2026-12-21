@@ -157,19 +157,15 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
-  align-items: end;
+  align-items: start;
 }
 
 .figure-pair .figure img {
+  aspect-ratio: 3 / 4.4;
   border-radius: 20px;
 }
 
-.figure-pair .figure:first-child img {
-  aspect-ratio: 3 / 4.4;
-}
-
 .figure-pair .figure:last-child img {
-  aspect-ratio: 3 / 3.6;
   object-position: 50% 42%;
 }
 
