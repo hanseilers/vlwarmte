@@ -43,7 +43,7 @@
   max-width: 18em;
   font-size: clamp(30px, 3.6vw, 46px);
   line-height: 1.06;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.015em;
 }
 
 .h2-sm {
@@ -67,7 +67,7 @@
 }
 
 .strong {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .small {
@@ -76,7 +76,7 @@
 
 .kicker {
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--cta);
@@ -87,7 +87,7 @@
   align-items: center;
   gap: 8px;
   min-height: 44px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--blue-600);
 }
 
@@ -150,7 +150,7 @@
 
 .figure figcaption {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .figure-pair {
@@ -234,7 +234,7 @@
   border-radius: 50%;
   background: var(--blue-900);
   color: #fff;
-  font-weight: 800;
+  font-weight: 650;
 }
 
 /* ---------- Lijsten ---------- */
@@ -246,7 +246,7 @@
   margin: 0;
   padding: 0;
   list-style: none;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .check-list li {
@@ -282,7 +282,7 @@
   padding: 16px 0;
   border-top: 1.5px solid var(--line);
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 600;
   counter-increment: step;
 }
 
@@ -302,7 +302,7 @@
   background: var(--blue-900);
   color: #fff;
   font-size: 17px;
-  font-weight: 800;
+  font-weight: 650;
 }
 
 .chips {
@@ -321,7 +321,7 @@
   background: #fff;
   color: var(--ink);
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -393,7 +393,7 @@
   align-items: center;
   gap: 14px;
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .wa-strip p::before {
@@ -430,7 +430,7 @@
 .cta-panel h2 {
   font-size: clamp(28px, 3.2vw, 40px);
   line-height: 1.08;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.015em;
 }
 
 .cta-panel p {
@@ -450,7 +450,7 @@
   display: inline-flex;
   align-items: center;
   min-height: 48px;
-  font-weight: 600;
+  font-weight: 550;
   color: #fff;
 }
 
@@ -517,7 +517,7 @@
   background: var(--cta);
   color: #fff;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 650;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -557,7 +557,7 @@
 
 .fld label {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .fld .req {
@@ -627,11 +627,11 @@
 }
 
 .form-foot a {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .status {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .status:empty {
@@ -671,8 +671,8 @@
   min-height: 64px;
   padding: 8px 0;
   font-size: 20px;
-  font-weight: 800;
-  letter-spacing: -0.01em;
+  font-weight: 600;
+  letter-spacing: -0.015em;
   line-height: 1.25;
   cursor: pointer;
   list-style: none;
@@ -709,7 +709,7 @@
 }
 
 .faq a {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .faq-groups {
@@ -774,7 +774,7 @@
 }
 
 .route-table td:last-child {
-  font-weight: 800;
+  font-weight: 650;
 }
 
 .guarantee {
@@ -789,7 +789,7 @@
 
 .guarantee h2 {
   font-size: clamp(28px, 3.2vw, 40px);
-  letter-spacing: -0.03em;
+  letter-spacing: -0.015em;
 }
 
 .guarantee-grid {
@@ -803,12 +803,12 @@
   flex-direction: column;
   gap: 4px;
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .big-num {
   font-size: 64px;
-  font-weight: 800;
+  font-weight: 650;
   line-height: 1;
   letter-spacing: -0.03em;
 }
@@ -857,7 +857,7 @@
   flex-direction: column;
   gap: 6px;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .project-steps img {
@@ -890,7 +890,7 @@
 .project-body h2 {
   font-size: clamp(30px, 3.4vw, 44px);
   line-height: 1.05;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.015em;
 }
 
 .facts {
@@ -909,7 +909,7 @@
 
 .facts dt {
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
@@ -946,7 +946,7 @@
 
 .info-grid .big {
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .info-grid span.big {
@@ -991,12 +991,12 @@
 
 .card--blue .eyebrow {
   color: var(--accent-soft);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .card--blue .price-big {
   font-size: 46px;
-  font-weight: 800;
+  font-weight: 650;
   line-height: 1;
   letter-spacing: -0.03em;
   color: #fff;
@@ -1075,13 +1075,13 @@
 
 .footer-brand {
   font-size: 20px;
-  font-weight: 800;
+  font-weight: 650;
   letter-spacing: -0.02em;
   color: #fff;
 }
 
 .footer-title {
-  font-weight: 700;
+  font-weight: 600;
   color: #fff;
 }
 
@@ -1095,7 +1095,7 @@
 
 .site-footer a.footer-strong {
   color: #fff;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
 }
 

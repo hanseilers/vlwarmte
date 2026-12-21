@@ -2,6 +2,14 @@
    Bevat: tokens, basis, header, hero, knoppen en de zwevende WhatsApp-knop.
    Alles onder de vouw staat in styles.css. */
 
+/* Source Sans 3 Latin · @fontsource-variable/source-sans-3 5.3.2 · SIL OFL */
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../fonts/source-sans-3-latin.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
 :root {
   --blue-900: #0a2c4d;
   --blue-800: #0d3a63;
@@ -24,7 +32,8 @@
   --warm: #fff4ef;
   --warm-line: #f3c3b0;
   --white: #fff;
-  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --system-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font: "Source Sans 3", var(--system-font);
   --shadow-cta: 0 14px 30px rgba(4, 20, 38, 0.35);
   --shadow-card: 0 30px 70px rgba(4, 20, 38, 0.45);
 
@@ -58,6 +67,7 @@ html {
 body {
   margin: 0;
   font-family: var(--font);
+  font-weight: 375;
   font-size: 17px;
   line-height: 1.55;
   color: var(--ink);
@@ -68,9 +78,9 @@ h1,
 h2,
 h3 {
   margin: 0;
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
 }
 
 p {
@@ -127,7 +137,7 @@ img {
   border-radius: 12px;
   background: #fff;
   color: var(--ink);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .skip-link:focus {
@@ -174,6 +184,7 @@ img {
 }
 
 .brand {
+  font-family: var(--system-font);
   display: flex;
   align-items: center;
   gap: 12px;
@@ -224,7 +235,7 @@ img {
   display: flex;
   gap: 26px;
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 550;
 }
 
 .site-nav a {
@@ -261,7 +272,7 @@ img {
   min-height: 44px;
   color: var(--on-blue-nav);
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 550;
   font-size: 15px;
   white-space: nowrap;
 }
@@ -316,7 +327,7 @@ img {
   border: 0;
   border-radius: 999px;
   font: inherit;
-  font-weight: 800;
+  font-weight: 650;
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
@@ -427,7 +438,7 @@ img {
 
 .eyebrow {
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 550;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent-soft);
@@ -437,7 +448,6 @@ img {
   max-width: 15em;
   font-size: clamp(38px, 4.6vw, 60px);
   line-height: 1.02;
-  letter-spacing: -0.03em;
 }
 
 .hero--home h1 {
@@ -469,7 +479,7 @@ img {
   align-items: center;
   gap: 8px;
   min-height: 48px;
-  font-weight: 600;
+  font-weight: 550;
   color: #fff;
 }
 
@@ -485,7 +495,7 @@ img {
   padding: 0;
   list-style: none;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 550;
   color: var(--on-blue);
 }
 
@@ -542,7 +552,7 @@ img {
   border-radius: 999px;
   background: var(--chip);
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 550;
 }
 
 /* Voorbeeldgesprek rechts in de hero (home en contact) */
@@ -586,7 +596,7 @@ img {
 
 .chat-head strong {
   display: block;
-  font-weight: 800;
+  font-weight: 650;
 }
 
 .chat-head span span {
@@ -647,7 +657,7 @@ img {
   background: var(--cta);
   color: #fff;
   font-size: 17px;
-  font-weight: 800;
+  font-weight: 650;
   text-decoration: none;
   box-shadow: 0 14px 34px rgba(4, 20, 38, 0.35);
   transition: opacity 0.2s, transform 0.2s;
